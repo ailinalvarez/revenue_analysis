@@ -46,7 +46,8 @@ function loadEmbeds() {
     const url = EMBEDS[key];
     if (!url) return;
     if (url.includes('REPLACE-ME') || url.includes('REPLACE-WITH-UUID')) return;
-    frame.src = url;
+    const sep = url.includes('?') ? '&' : '?';
+    frame.src = `${url}${sep}ngrok-skip-browser-warning=true`;
   });
 }
 

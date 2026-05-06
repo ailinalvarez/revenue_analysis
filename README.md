@@ -5,7 +5,7 @@ A data storytelling portfolio site by **Ailin Alvarez**. Scroll-driven narrative
 **Stack:** MySQL + Docker + Metabase + ngrok + GitHub Pages.
 **Code:** plain HTML, CSS, vanilla JS. No build step, no frameworks.
 
-🔗 Live site (after GH Pages enabled): `https://ailinbasse.github.io/revenue_analysis`
+🔗 Live site (after GH Pages enabled): `https://ailinalvarez.github.io/revenue_analysis`
 
 ---
 

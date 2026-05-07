@@ -19,7 +19,7 @@
      Metabase → open question → Share icon → Public link tab
      Copy iframe src, replace http://localhost:3000 with METABASE_BASE.
 ------------------------------------------------------------------- */
-const METABASE_BASE = 'https://oversweet-epidermal-spoon.ngrok-free.dev'; // ← change when ngrok restarts
+const METABASE_BASE = 'https://laptop-aei80akt.tail91f257.ts.net'; // ← change when ngrok restarts
 
 const EMBEDS = {
   totalRevenue: `${METABASE_BASE}/public/question/cbb20f4a-672c-4000-8c14-7f3b53e81013`,
@@ -46,8 +46,7 @@ function loadEmbeds() {
     const url = EMBEDS[key];
     if (!url) return;
     if (url.includes('REPLACE-ME') || url.includes('REPLACE-WITH-UUID')) return;
-    const sep = url.includes('?') ? '&' : '?';
-    frame.src = `${url}${sep}ngrok-skip-browser-warning=true`;
+    frame.src = url;
   });
 }
 
